@@ -1,6 +1,6 @@
 # 🚀 DSA-Problems (Java + Hinglish Notes)
 
-> This repository contains DSA problems solved in **Java** with easy **Hinglish comments**, structured **notes + dry runs**, **TC/SC analysis**, and a **daily solved checklist**.
+> Daily DSA practice tracker in **Java** with easy **Hinglish comments**, structured **notes + step-by-step dry runs**, **TC/SC analysis**, and a **date-wise checklist**.
 
 ---
 
@@ -19,32 +19,14 @@
 
 ```text
 DSA-Problems/
-├── README.md                    # Daily checklist, progress tracker & topic index
-├── notes/                       # Structured Hinglish notes (1. Problem, 2. Intuition, 3. Algo, 4. Code, 5. TC/SC + Dry Run)
-│   └── array/
-│       └── 0018_4Sum.md
-├── array/                       # Array problems (including FourSum.java)
-├── hashing/                     # Hashing problems
-├── LinkedList/                  # Linked List problems
-└── Stack/                       # Stack problems
+├── .gitignore
+├── README.md                    # Daily checklist & progress tracker
+├── array/
+│   └── FourSum.java             # LeetCode 18 (2026-12-31)
+└── notes/
+    └── array/
+        └── 0018_4Sum.md         # Hinglish Notes + Dry Run
 ```
-
----
-
-## 🗂️ Existing Practice Files (Topic-Wise)
-
-### `array/`
-- [`FourSum.java`](./array/FourSum.java) *(LeetCode 18 — 2026-12-31)*
-- `TrappingRain.java`, `maxSubarray.java`, `MaxCircular.java`, `MaximumDiffernce.java`, `ReverseArray.java`, `checkSorted.java`, `eqilibriumPoint.java`, `evenOdd.java`, `freqArray.java`, `lead.java`, `leftRotateByD.java`, `leftRotateByOne.java`, `max1.java`, `maxInRange.java`, `minFlips.java`, `moveAllZeroes.java`, `prefixSum.java`, `removeDuplicates.java`, `stockBuySell.java`, `subArraySum.java`, `windowSliding.java`
-
-### `hashing/`
-- `Intersection.java`, `countDsitinct.java`, `freq.java`, `morethan1.java`, `pairWithGivenSum.java`, `subArrayWithZeroSum.java`, `union.java`
-
-### `LinkedList/`
-- `Node.java`, `InsertAtBegining.java`, `InsertAtEnd.java`, `InsertAtPosition.java`, `DeleteSingleLinkedList.java`, `Test.java`
-
-### `Stack/`
-- `StackUsingArray.java`, `StackUse.java`, `StackEmptyException.java`, `StackFullException.java`
 
 ---
 
